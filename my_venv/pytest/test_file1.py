@@ -16,9 +16,9 @@ def test_string_check():
 
 # Test Case 3: Should PASS
 def test_numerical_check():
-    assert 35 == add_numbers(15, 20), f"result for 15 & 20 is {r}, not 30"
+    assert 35 == add_numbers(15, 20), f"result for 15 & 20 is {add_numbers(15, 20)}, not 30"
 
 
 # Test Case 4: Should FAIL
 def test_numerical_check():
-    assert 99 == mul(5, 20), f"result for 15 & 20 is {r}, not 30"
+    assert 99 == mul(5, 20), f"result for 15 & 20 is {mul(5, 20)}, not 30"
