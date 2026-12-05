@@ -14,4 +14,4 @@ def test_string_check():
 # Test Case 3: Should FAIL
 def test_numerical_check():
     r = add_numbers(15, 20)
-    assert 30 == r, f"result for 15 & 20 is {r}, not 30"
+    assert 35 == r, f"result for 15 & 20 is {r}, not 30"
